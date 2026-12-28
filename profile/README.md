@@ -1,3 +1,3 @@
-# RLHF & Friends
+# RADFAN
 
-Rain all day, fine-tuning all night
+Raining All Day, Fine-tuning All Night 🌧️
